@@ -1,4 +1,5 @@
-
+function greet() {
+  console.log("
 document.addEventListener('DOMContentLoaded', function () {
         const btWole = document.getElementById('btWole');
         const msgFont = document.getElementById('msgfont');
@@ -100,4 +101,7 @@ document.addEventListener('DOMContentLoaded', function () {
             xhr.setRequestHeader('Content-Type', 'application/json');
             xhr.send(JSON.stringify(data));
         }
-    });
+    });");
+}
+
+greet();
